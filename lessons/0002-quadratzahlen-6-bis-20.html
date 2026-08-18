@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Lektion 2: Quadratzahlen 6² bis 20²</title>
+<style>
+:root {
+  --ink: #1a1a1a;
+  --paper: #fdfcf9;
+  --accent: #b8442f;
+  --accent-soft: #f4e3de;
+  --line: #ddd8cf;
+  --muted: #7a7368;
+  --good: #3d7a4f;
+  --bad: #b8442f;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Georgia", serif;
+  --sans: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--serif); max-width: 680px; margin: 0 auto; padding: 3rem 1.5rem 5rem; line-height: 1.6; font-size: 19px; }
+h1 { font-size: 2rem; margin-bottom: 0.2rem; line-height: 1.15; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; border-bottom: 1px solid var(--line); padding-bottom: 0.3rem; }
+.subtitle { font-family: var(--sans); color: var(--muted); font-size: 1rem; margin-bottom: 2rem; }
+p { margin: 1rem 0; }
+.callout { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 1rem 1.2rem; margin: 1.5rem 0; font-family: var(--sans); font-size: 0.95rem; }
+.callout strong { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-family: var(--mono); font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--line); }
+th { font-family: var(--sans); font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+nav.lesson-nav { font-family: var(--sans); font-size: 0.9rem; margin: 3rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; color: var(--muted); }
+nav.lesson-nav a { color: var(--accent); text-decoration: none; }
+nav.lesson-nav a:hover { text-decoration: underline; }
+.ask-teacher { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); background: #f2f0eb; border-radius: 6px; padding: 0.8rem 1rem; margin-top: 2.5rem; }
+.quiz { font-family: var(--sans); border: 1px solid var(--line); border-radius: 8px; padding: 1.3rem; margin: 1.2rem 0; background: #fff; }
+.quiz .q { font-weight: 600; margin-bottom: 0.7rem; font-size: 1.3rem; }
+.quiz input[type="text"] { font-family: var(--mono); font-size: 1.1rem; padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 4px; width: 7rem; }
+.quiz button { font-family: var(--sans); background: var(--accent); color: white; border: none; padding: 0.45rem 1rem; border-radius: 4px; cursor: pointer; margin-left: 0.5rem; font-size: 0.95rem; }
+.quiz button:hover { opacity: 0.9; }
+.feedback { margin-top: 0.7rem; font-size: 0.95rem; min-height: 1.3rem; }
+.feedback.correct { color: var(--good); }
+.feedback.wrong { color: var(--bad); }
+.score-row { display: flex; justify-content: space-between; font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+.timer { font-variant-numeric: tabular-nums; }
+.timer.low { color: var(--bad); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<h1>Lektion 2 · Quadratzahlen 6² bis 20²</h1>
+<p class="subtitle">Da 1²&ndash;5² schon saß, geht's direkt weiter &mdash; und diesmal mit Zeitdruck.</p>
+
+<p>Du kennst das Prinzip schon: <strong>Zahl × Zahl</strong>. Jetzt kommen die größeren Quadratzahlen dazu, bis 20² = 400.</p>
+
+<table>
+<thead><tr><th>n</th><th>n²</th><th>n</th><th>n²</th><th>n</th><th>n²</th></tr></thead>
+<tbody>
+<tr><td>6</td><td>36</td><td>11</td><td>121</td><td>16</td><td>256</td></tr>
+<tr><td>7</td><td>49</td><td>12</td><td>144</td><td>17</td><td>289</td></tr>
+<tr><td>8</td><td>64</td><td>13</td><td>169</td><td>18</td><td>324</td></tr>
+<tr><td>9</td><td>81</td><td>14</td><td>196</td><td>19</td><td>361</td></tr>
+<tr><td>10</td><td>100</td><td>15</td><td>225</td><td>20</td><td>400</td></tr>
+</tbody>
+</table>
+
+<div class="callout">
+<strong>Trick für Zahlen, die auf 5 enden</strong> (z.B. 15²): Nimm die Zahl ohne die 5 (hier: 1), multipliziere sie mit ihrem Nachfolger (2): 1 × 2 = 2. Häng „25" an → 15² = <strong>225</strong>. Funktioniert genauso bei 5²=25, 15²=225 &ndash; probier's bei einer größeren Zahl deiner Wahl.
+</div>
+
+<div class="callout">
+<strong>Endziffer-Trick zum Gegenchecken:</strong> Quadratzahlen enden nur auf 0, 1, 4, 5, 6 oder 9 &ndash; nie auf 2, 3, 7 oder 8. Praktisch, um dein eigenes Ergebnis grob zu prüfen.
+</div>
+
+<h2>Herausforderung: gemischt, mit Timer</h2>
+
+<p>Diesmal kommt der volle Bereich 1²&ndash;20² gemischt dran &mdash; und ein Timer läuft mit. Kein Druck, aber ein bisschen Tempo schadet nicht.</p>
+
+<div class="quiz" id="quiz">
+  <div class="score-row">
+    <span id="progress">Frage 1 / 15</span>
+    <span class="timer" id="timer">0.0s</span>
+  </div>
+  <div class="q" id="q-text">? × ? = ?</div>
+  <input type="text" id="answer" inputmode="numeric" autocomplete="off">
+  <button id="check-btn">Prüfen</button>
+  <div class="feedback" id="feedback"></div>
+  <div class="score-row">
+    <span id="score">0 / 0 richtig</span>
+    <span id="avg"></span>
+  </div>
+</div>
+
+<div class="ask-teacher">
+💬 Wenn ein Trick nicht klar ist, oder du weitere Muster entdecken willst (z.B. warum die 5er-Regel funktioniert) &mdash; frag einfach nach.
+</div>
+
+<nav class="lesson-nav">
+<a href="0001-quadratzahlen-einfuehrung.html">← Lektion 1</a>
+<span>Lektion 2</span>
+</nav>
+
+<script>
+  const nums = [6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,1,2,3,4,5];
+  // Shuffle, take first 15 for a mixed but focused round weighted toward the new range
+  const pool = [];
+  for (let n = 6; n <= 20; n++) pool.push(n);
+  for (let n = 1; n <= 5; n++) pool.push(n); // include a few easy ones for interleaving
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  const items = pool.slice(0, 15);
+
+  let idx = 0, correct = 0, total = 0, startTime = null, timerInterval = null, totalTimeSpent = 0;
+  const qText = document.getElementById('q-text');
+  const input = document.getElementById('answer');
+  const feedback = document.getElementById('feedback');
+  const score = document.getElementById('score');
+  const progress = document.getElementById('progress');
+  const timerEl = document.getElementById('timer');
+  const avgEl = document.getElementById('avg');
+
+  function startTimer() {
+    startTime = performance.now();
+    if (timerInterval) clearInterval(timerInterval);
+    timerInterval = setInterval(() => {
+      const elapsed = (performance.now() - startTime) / 1000;
+      timerEl.textContent = elapsed.toFixed(1) + "s";
+      timerEl.className = elapsed > 8 ? "timer low" : "timer";
+    }, 100);
+  }
+
+  function showQuestion() {
+    if (idx >= items.length) {
+      if (timerInterval) clearInterval(timerInterval);
+      qText.textContent = "Fertig! 🎉";
+      input.style.display = 'none';
+      document.getElementById('check-btn').style.display = 'none';
+      timerEl.textContent = '';
+      const avg = total > 0 ? (totalTimeSpent / total).toFixed(1) : '0';
+      feedback.textContent = correct + " von " + total + " richtig, Ø " + avg + "s pro Frage.";
+      feedback.className = 'feedback correct';
+      return;
+    }
+    const n = items[idx];
+    progress.textContent = "Frage " + (idx + 1) + " / " + items.length;
+    qText.textContent = n + " × " + n + " = ?";
+    input.value = '';
+    input.focus();
+    startTimer();
+  }
+
+  function check() {
+    if (idx >= items.length) return;
+    if (timerInterval) clearInterval(timerInterval);
+    const elapsed = (performance.now() - startTime) / 1000;
+    totalTimeSpent += elapsed;
+    const n = items[idx];
+    const sq = n * n;
+    const val = parseInt(input.value, 10);
+    total++;
+    if (val === sq) {
+      correct++;
+      feedback.textContent = "Richtig! (" + elapsed.toFixed(1) + "s)";
+      feedback.className = 'feedback correct';
+    } else {
+      feedback.textContent = "Nicht ganz. " + n + " × " + n + " = " + sq + ".";
+      feedback.className = 'feedback wrong';
+    }
+    score.textContent = correct + " / " + total + " richtig";
+    idx++;
+    setTimeout(showQuestion, 900);
+  }
+
+  document.getElementById('check-btn').addEventListener('click', check);
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') check(); });
+  showQuestion();
+</script>
+
+</body>
+</html>

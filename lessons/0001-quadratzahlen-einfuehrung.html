@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Lektion 1: Was sind Quadratzahlen?</title>
+<style>
+:root {
+  --ink: #1a1a1a;
+  --paper: #fdfcf9;
+  --accent: #b8442f;
+  --accent-soft: #f4e3de;
+  --line: #ddd8cf;
+  --muted: #7a7368;
+  --good: #3d7a4f;
+  --good-bg: #e7f0e6;
+  --bad: #b8442f;
+  --bad-bg: #f9e8e4;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Georgia", serif;
+  --sans: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem;
+  line-height: 1.6;
+  font-size: 19px;
+}
+h1 { font-size: 2rem; margin-bottom: 0.2rem; line-height: 1.15; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; border-bottom: 1px solid var(--line); padding-bottom: 0.3rem; }
+.subtitle { font-family: var(--sans); color: var(--muted); font-size: 1rem; margin-bottom: 2rem; }
+p { margin: 1rem 0; }
+.callout { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 1rem 1.2rem; margin: 1.5rem 0; font-family: var(--sans); font-size: 0.95rem; }
+.callout strong { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-family: var(--mono); font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--line); }
+th { font-family: var(--sans); font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+nav.lesson-nav { font-family: var(--sans); font-size: 0.9rem; margin: 3rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; color: var(--muted); }
+nav.lesson-nav a { color: var(--accent); text-decoration: none; }
+nav.lesson-nav a:hover { text-decoration: underline; }
+.ask-teacher { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); background: #f2f0eb; border-radius: 6px; padding: 0.8rem 1rem; margin-top: 2.5rem; }
+.quiz { font-family: var(--sans); border: 1px solid var(--line); border-radius: 8px; padding: 1.3rem; margin: 1.2rem 0; background: #fff; }
+.quiz .q { font-weight: 600; margin-bottom: 0.7rem; font-size: 1.05rem; }
+.quiz input[type="text"] { font-family: var(--mono); font-size: 1rem; padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 4px; width: 6rem; }
+.quiz button { font-family: var(--sans); background: var(--accent); color: white; border: none; padding: 0.45rem 1rem; border-radius: 4px; cursor: pointer; margin-left: 0.5rem; font-size: 0.95rem; }
+.quiz button:hover { opacity: 0.9; }
+.feedback { margin-top: 0.7rem; font-size: 0.95rem; min-height: 1.3rem; }
+.feedback.correct { color: var(--good); }
+.feedback.wrong { color: var(--bad); }
+.score { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 1rem; text-align: right; }
+.dot-grid { display: inline-grid; gap: 3px; vertical-align: middle; margin: 0.5rem 0; }
+.dot-grid span { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: block; }
+</style>
+</head>
+<body>
+
+<h1>Lektion 1 · Was sind Quadratzahlen?</h1>
+<p class="subtitle">Ziel: Verstehen, was eine Quadratzahl ist &mdash; und die ersten 5 sicher im Kopf haben.</p>
+
+<p>
+Eine <strong>Quadratzahl</strong> entsteht, wenn du eine Zahl mit sich selbst multiplizierst.
+</p>
+
+<p style="text-align:center; font-size:1.4rem; font-family: var(--mono);">
+4 &times; 4 = 16
+</p>
+
+<p>Man schreibt das kurz als <strong>4²</strong> (gesprochen: „vier hoch zwei" oder „vier Quadrat"). Die kleine 2 sagt: „nimm die Zahl zweimal als Faktor".</p>
+
+<div class="callout">
+<strong>Warum heißt das „Quadrat"?</strong> Weil du dir ein echtes Quadrat aus Punkten vorstellen kannst, das genau so viele Punkte in der Breite wie in der Höhe hat.
+</div>
+
+<p>Hier ist 4² als Punktequadrat &mdash; 4 Punkte breit, 4 Punkte hoch, macht 16 Punkte insgesamt:</p>
+
+<div class="dot-grid" style="grid-template-columns: repeat(4, 1fr);">
+<span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span>
+<span></span><span></span><span></span><span></span>
+</div>
+
+<h2>Die ersten fünf Quadratzahlen</h2>
+
+<table>
+<thead><tr><th>Rechnung</th><th>Ergebnis</th></tr></thead>
+<tbody>
+<tr><td>1 × 1</td><td>1</td></tr>
+<tr><td>2 × 2</td><td>4</td></tr>
+<tr><td>3 × 3</td><td>9</td></tr>
+<tr><td>4 × 4</td><td>16</td></tr>
+<tr><td>5 × 5</td><td>25</td></tr>
+</tbody>
+</table>
+
+<h2>Ein Muster entdecken</h2>
+
+<p>Schau dir die Abstände zwischen den Quadratzahlen an: von 1 zu 4 sind es 3, von 4 zu 9 sind es 5, von 9 zu 16 sind es 7 &hellip;</p>
+
+<p style="font-family: var(--mono); text-align:center;">1 &nbsp;<span style="color:var(--muted)">+3</span>&nbsp; 4 &nbsp;<span style="color:var(--muted)">+5</span>&nbsp; 9 &nbsp;<span style="color:var(--muted)">+7</span>&nbsp; 16 &nbsp;<span style="color:var(--muted)">+9</span>&nbsp; 25</p>
+
+<p>Die Abstände sind immer <strong>ungerade Zahlen</strong>, die um 2 wachsen. Das gilt bis 20² &mdash; das ist kein Zufall, sondern lässt sich beweisen. Details dazu findest du beim <a href="https://www.schule-bw.de/faecher-und-schularten/mathematisch-naturwissenschaftliche-faecher/mathematik/unterrichtsmaterialien/sekundarstufe1/zahl/besondere-zahlen/quadratzahlen">Landesbildungsserver Baden-Württemberg</a> &mdash; das ist eine gute Primärquelle, wenn du tiefer einsteigen willst.</p>
+
+<h2>Kurzer Check</h2>
+
+<p>Trag das Ergebnis ein und drück Enter oder klick auf „Prüfen". Kein Rätselraten &mdash; du sollst rechnen, nicht raten.</p>
+
+<div class="quiz" id="quiz">
+  <div class="q" id="q-text">1 × 1 = ?</div>
+  <input type="text" id="answer" inputmode="numeric" autocomplete="off">
+  <button id="check-btn">Prüfen</button>
+  <div class="feedback" id="feedback"></div>
+  <div class="score" id="score">0 / 0 richtig</div>
+</div>
+
+<div class="ask-teacher">
+💬 Wenn dir etwas unklar ist &mdash; frag einfach nach! Dein Lehrer hier kann alles nochmal anders erklären.
+</div>
+
+<nav class="lesson-nav">
+<span>Lektion 1</span>
+<a href="0002-quadratzahlen-6-bis-20.html">Lektion 2: 6²–20² mit Timer →</a>
+</nav>
+
+<script>
+  // Only quiz on 1²-5², matching what this lesson taught
+  const items = [
+    [1,1],[2,4],[3,9],[4,16],[5,25],
+    [1,1],[2,4],[3,9],[4,16],[5,25]
+  ];
+  // Shuffle
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  let idx = 0, correct = 0, total = 0;
+  const qText = document.getElementById('q-text');
+  const input = document.getElementById('answer');
+  const feedback = document.getElementById('feedback');
+  const score = document.getElementById('score');
+
+  function showQuestion() {
+    if (idx >= items.length) {
+      qText.textContent = "Geschafft! 🎉";
+      input.style.display = 'none';
+      document.getElementById('check-btn').style.display = 'none';
+      feedback.textContent = "Alle Fragen durch. Sehr gut geübt.";
+      feedback.className = 'feedback correct';
+      return;
+    }
+    const [n] = items[idx];
+    qText.textContent = n + " × " + n + " = ?";
+    input.value = '';
+    input.focus();
+  }
+
+  function check() {
+    if (idx >= items.length) return;
+    const [n, sq] = items[idx];
+    const val = parseInt(input.value, 10);
+    total++;
+    if (val === sq) {
+      correct++;
+      feedback.textContent = "Richtig!";
+      feedback.className = 'feedback correct';
+    } else {
+      feedback.textContent = "Nicht ganz. " + n + " × " + n + " = " + sq + ".";
+      feedback.className = 'feedback wrong';
+    }
+    score.textContent = correct + " / " + total + " richtig";
+    idx++;
+    setTimeout(showQuestion, 900);
+  }
+
+  document.getElementById('check-btn').addEventListener('click', check);
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') check(); });
+  showQuestion();
+</script>
+
+</body>
+</html>
